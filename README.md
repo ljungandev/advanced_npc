@@ -52,8 +52,8 @@ function anpc:api/spawn
 
 The following configuration values will be the same for all NPCs. 
 
-```
-# 1 = Send command feedback, 0 = No command feedback
+```mcfunction
+# 1 = Send command feedback, 0 = Do not send command feedback
 scoreboard players set #feedback anpc.api 1
 
 # Cooldown for players to interact with NPC
