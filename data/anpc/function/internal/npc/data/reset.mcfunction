@@ -1,0 +1,17 @@
+data remove storage anpc:internal npc.movement_speed
+data remove storage anpc:internal npc.no_ai
+data remove storage anpc:internal npc.rotation
+data remove storage anpc:internal npc.display_name
+data remove storage anpc:internal npc.pose
+data remove storage anpc:internal npc.face_nearby_player
+data remove storage anpc:internal npc.on_player_interact
+data remove storage anpc:internal npc.actions
+data remove storage anpc:internal npc.actions_copy
+data remove storage anpc:internal npc.dialogues
+data remove storage anpc:internal npc.name_tag_distance
+data remove storage anpc:internal npc.dialogue_box_distance
+data remove storage anpc:internal npc.dialogue_icon_distance
+data remove storage anpc:internal npc.face_nearby_player_distance
+data remove storage anpc:internal npc.dialogues_copy
+data remove storage anpc:internal npc.dialogue
+data remove storage anpc:internal npc.dialogue_sound
