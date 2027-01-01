@@ -12,3 +12,6 @@ team modify anpc.npc collisionRule pushOwnTeam
 team modify anpc.npc nametagVisibility never
 team add anpc.npc_component
 team modify anpc.npc_component collisionRule never
+
+execute unless score #feedback anpc.api matches 0.. run scoreboard players set #feedback anpc.api 1
+execute unless score #npc_interact_cooldown anpc.api matches 0.. run scoreboard players set #npc_interact_cooldown anpc.api 10

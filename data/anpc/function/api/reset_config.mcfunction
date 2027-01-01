@@ -1,7 +1,7 @@
 data modify storage anpc:api config set value {\
     rotation: [0.0, 0.0],\
     no_ai: true,\
-    movement_speed: 0.7,\
+    movement_speed: 0.9,\
     glowing: false,\
     profile: {},\
     hidden_layers: [],\
@@ -18,3 +18,5 @@ data modify storage anpc:api config set value {\
     dialogue_icon_distance: 15,\
     face_nearby_player_distance: 10,\
 }
+
+execute if score #feedback anpc.api matches 1 run tellraw @s ["", { text: "[ANPC] ", color: "dark_aqua" }, { text: "Reset config" }]

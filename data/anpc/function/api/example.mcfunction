@@ -1,23 +1,3 @@
-# Default values
-# rotation set value [0.0, 0.0]
-# no_ai set value true 
-# movement_speed set value 0.7
-# glowing set value false
-# profile set value {}
-# hidden_layers set value []
-# main_hand set value "right"
-# pose set value "standing"
-# equipment set value {}
-# display_name set value {}
-# face_nearby_player set value false
-# on_player_interact set value ""
-# actions set value []
-# dialogues set value []
-# name_tag_distance set value 30
-# dialogue_box_distance set value 30
-# dialogue_icon_distance set value 15
-# face_nearby_player_distance set value 10
-
 function anpc:api/reset_config
 
 data modify storage anpc:api config set value {\

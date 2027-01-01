@@ -1,4 +1,4 @@
-data modify entity @e[type=minecraft:mannequin, tag=anpc, tag=npc, tag=current, limit=1] Pos set from entity @s Pos
+execute at @s run tp @e[type=minecraft:mannequin, tag=anpc, tag=npc, tag=current, limit=1] ~ ~ ~
 
 item replace entity @s weapon.mainhand with minecraft:air
 
